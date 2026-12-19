@@ -1,16 +1,27 @@
-## Hi there 👋
+# GaMa Games
 
-<!--
-**gamakids8-commits/gamakids8-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GaMa Games** is an indie mobile studio developing casual games and practical utility apps for **Android (Google Play)**.
 
-Here are some ideas to get you started:
+🌐 Website: https://games.gamaads.com/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Our Apps & Games
+
+| Project | Category | Platform | Link |
+| :--- | :--- | :--- | :--- |
+| *Game / App Name* | Casual Game / Utility | Android | [Google Play](#) |
+
+## FAQ
+
+**Where can I download GaMa Games apps?**  
+All official releases are published on Google Play under the **GaMa Games** developer profile.
+
+**Are the apps free to use?**  
+Yes, our apps and games are free to download and use on Android devices.
+
+## Official Links & Contact
+* **Website:** https://games.gamaads.com/
+* **YouTube:** https://youtube.com/@gamagamesstudio
+* **Instagram:** https://www.instagram.com/gamakids8
+* **TikTok:** https://www.tiktok.com/@gama.kids4
+* **Email:** gamakids8@gmail.com
+
