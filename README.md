@@ -20,6 +20,7 @@
 | **Scoop Shop: ASMR Charm Game** | Casual / ASMR Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gama.scoopshop) |
 | **Last Ember: Roguelike Survivor** | Action / Roguelike Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.lastember) |
 | **Packed! Packing Puzzle Game** | Puzzle / Casual Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.packed) |
+| **Kids Calculator & Math Games** | Educational / Math Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.boltkid) |
 
 
 ## FAQ
