@@ -11,6 +11,7 @@
 | **Void Eater: Black Hole Games** | Arcade / Casual Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.voideater) |
 | **Secret Santa – Gift Name Draw** | Utility / Party & Events | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.secretsanta) |
 | **Moto Trial: Dirt Bike Stunts** | Racing / Stunt Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.mototrial) |
+| **Fair Nardy: Backgammon Offline** | Board / Classic Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.fairnardy.app) |
 
 
 ## FAQ
