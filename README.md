@@ -13,6 +13,7 @@
 | **Moto Trial: Dirt Bike Stunts** | Racing / Stunt Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.mototrial) |
 | **Fair Nardy: Backgammon Offline** | Board / Classic Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.fairnardy.app) |
 | **Doll Dress Up Games for Kids** | Casual / Dress Up Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.dressup) |
+| **Flags Quiz: Guess the Country** | Trivia / Quiz Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.guesscountry) |
 
 
 ## FAQ
