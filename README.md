@@ -17,6 +17,7 @@
 | **Timber: Wood Block Puzzle** | Puzzle / Casual Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.timber) |
 | **Splash Squad: Paintball Game** | Action / Shooter Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.splashsquad) |
 | **Pet Dress Up: Dog & Cat Games** | Casual / Dress Up Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gamagames.petdress) |
+| **Scoop Shop: ASMR Charm Game** | Casual / ASMR Game | Android | [Google Play](https://play.google.com/store/apps/details?id=com.gama.scoopshop) |
 
 
 ## FAQ
